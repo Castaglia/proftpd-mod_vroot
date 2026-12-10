@@ -1,0 +1,31 @@
+version = 1
+
+# ProFTPD Project licensing
+[[annotations]]
+path = [
+  ".codeql.yml",
+  ".gitattributes",
+  ".github/**",
+  ".gitignore",
+  "Makefile.in",
+  "README.md",
+  "configure.in",
+  "configure",
+  "mod_vroot.*",
+  "t/**",
+  "tests.pl",
+  "*.c",
+  "*.h"
+] 
+SPDX-FileCopyrightText = "2026 TJ Saunders"
+SPDX-License-Identifier = "GPL-2.0-only WITH vsftpd-openssl-exception"
+
+# Other licenses
+[[annotations]]
+path = [
+  "**/config.guess",
+  "**/config.sub",
+  "**/install-sh",
+]
+SPDX-FileCopyrightText = "1991 Free Software Foundation"
+SPDX-License-Identifier = "GPL-2.0-or-later"
